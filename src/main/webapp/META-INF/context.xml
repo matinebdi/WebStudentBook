@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context>
+    <Resource name="jdbc/student_tracker"
+              auth="Container"
+              type="javax.sql.DataSource"
+              maxTotal="20"
+              maxIdle="5"
+              maxWaitMillis="10000"
+              username="SYS"
+              password="admin"
+              driverClassName="oracle.jdbc.OracleDriver"
+              connectionProperties="internal_logon=SYSDBA"
+              url="jdbc:oracle:thin:@localhost:1521:XE"/>
+</Context>
